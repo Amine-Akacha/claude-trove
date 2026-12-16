@@ -152,6 +152,12 @@ the details.
 standard test runners, so they stop prompting. Denies force-push, hard reset,
 and reads of `.env` / private keys.
 
+## Global CLAUDE.md
+
+`memory/CLAUDE.md` is linked to `~/.claude/CLAUDE.md`, so its preferences apply
+in every project (for example: small, targeted commits). If you already have a
+`~/.claude/CLAUDE.md`, the installer skips it; merge yours in and re-run.
+
 ## Templates
 
 `templates/CLAUDE.md.node` and `.python` — starting points to drop into a repo
@@ -179,6 +185,7 @@ docs/img/                README screenshots
 tmux/                    hook + popup scripts (linked into ~/.claude/bin) and claude.tmux
 lib/platform.sh          open a URL / send a notification on WSL, macOS or Linux
 settings/<module>.json   each module's hooks/permissions, merged by install.sh (__TROVE__ = repo path)
+memory/CLAUDE.md         global preferences, linked to ~/.claude/CLAUDE.md
 templates/               CLAUDE.md starting points per stack
 mcp/.mcp.json.example    MCP servers worth having
 install.sh

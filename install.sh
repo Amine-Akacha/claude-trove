@@ -18,6 +18,7 @@ SETTINGS="$CLAUDE_DIR/settings.json"
 # name|default|description
 MODULES="
 skills|on|Workflow skills: /audit /ship-fix /prep-pr /i-have-adhd
+memory|on|Global CLAUDE.md with your standing preferences (e.g. small commits)
 core|on|Hooks: format on edit, background tests on stop, branch warning on main + safe permissions
 statusline|on|Status line: model, context window, cost, plan usage, git branch, PR
 tmux|on|tmux session board (prefix+C), open PRs (prefix+P), window state + desktop notifications
@@ -87,6 +88,9 @@ if want skills; then
   done
 fi
 want task && link "$REPO/skills/task" "$CLAUDE_DIR/skills/task"
+
+# --- memory: global CLAUDE.md ---------------------------------------------
+want memory && link "$REPO/memory/CLAUDE.md" "$CLAUDE_DIR/CLAUDE.md"
 
 # --- tmux: scripts at a stable path for tmux.conf -------------------------
 if want tmux; then

@@ -20,6 +20,6 @@
 
 ## Rules
 - Never commit without a green test run.
-- One concern per commit.
+- Small, targeted commits: one concern each, so history stays navigable and bisectable.
 - Match surrounding style; no drive-by refactors or reformatting.
 - <Anything that has bitten you before — put it here, it saves the most time>
